@@ -31,7 +31,7 @@ Strapi · Sanity · Tailwind CSS · Figma
 Vercel · Render · IONOS
 
 **Development & API-Tools:**  
-Git · GitHub · VS Code · Postman · Thunder Client · Prettier
+Git · GitHub · Docker · VS Code · Postman · Thunder Client · Prettier
 
 **Analytics:**
 Google · Matomo
@@ -42,10 +42,13 @@ Google · Matomo
 
 Hier findest du eine Auswahl meiner bisherigen Arbeiten und Projekte.
 
-- Upcoming: **Fotograf Stefan Schacher** – Portfolio-Website für den Leipziger Fotografen Stefan Schacher mit **Next.js**, **Tailwind CSS** und **CMS Strapi**
+- Upcoming: **Fotograf Stefan Schacher** – Portfolio-Website für den Leipziger Fotografen Stefan Schacher mit **Next.js**, **Tailwind CSS**, **CMS Strapi**, **PostgreSQL** und **Docker**
+- **D.A.M.N.(Digital Artwork Management Network)** – Selbst entwickeltes CMS zur Verwaltung von Ausstellungen, Kunstwerken und Künstler:innen sowie zur unkomplizierten Gestaltung interaktiver Ausstellungsscreens. Die Plattform richtet sich an Museen und Galerien und unterstützt die zentrale Verwaltung mehrsprachiger Ausstellungsinhalte.
+Gemeinschaftliches Abschlussprojekt im Team **Pepper-n-Salt**, entwickelt mit **React**, **Vite**, **TypeScript**, **Bun**, **Express**, **PostgreSQL** und **Tailwind CSS**.
+**Mein Beitrag & Technologien:** Frontend- und Backend-Entwicklung, Implementierung von API-Endpunkten, Datenbankmodellierung und -anbindung mit PostgreSQL sowie Arbeit mit Cloudinary und Zod.
 - **DiscriminAid** - Offizielle Website für die Initiative, die gegen Lohndiskriminierung von Frauen* kämpft, mit **Next.js**, **Tailwind CSS**, **Vite** und **CMS Sanity**
-- **Alte Schule Bissingen o. L.** – Website für ein Kreativhaus mit HTML, CSS und erstem leichten JS
 - **Schlaupause** – Interaktive Lernplattform (Desktopanwendung) für Grundschüler:innen in Sachsen mit HTML, CSS, umfangreicher JS-Spielelogik
+- **Alte Schule Bissingen o. L.** – Website für ein Kreativhaus mit HTML, CSS und erstem leichten JS
 
 ---
 
